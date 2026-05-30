@@ -26,7 +26,7 @@ export function CtaCardSection() {
 
         {/* Right Content (CTA Buttons) */}
         {/* Figma: gap 40px, CONTACT US (outline), REQUEST DEMO (primary) */}
-        <div className="flex flex-row items-center gap-[40px] justify-start lg:justify-end w-full lg:w-auto flex-shrink-0 whitespace-nowrap">
+        <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 sm:gap-[40px] justify-start lg:justify-end w-full lg:w-auto flex-shrink-0">
           <BrandButton href="#contact" variant="outline">
             Contact Us
           </BrandButton>

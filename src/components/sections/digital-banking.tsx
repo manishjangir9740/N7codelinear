@@ -128,10 +128,10 @@ export function DigitalBankingSection() {
           <div className="w-full lg:max-w-[614px] grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-[76px] items-center relative z-10">
             
             {/* Left inside: mockup */}
-            <div className="flex justify-center items-center relative py-6 z-10 max-w-[269px] w-full">
+            <div className="flex justify-center items-center relative py-6 z-10 w-full max-w-[269px] mx-auto">
               {/* Orange/Gold linear gradient glow behind iPhone */}
               <div 
-                className="absolute w-[450px] h-[450px] rounded-full opacity-[0.05] blur-[100px] z-0 pointer-events-none"
+                className="absolute w-[260px] h-[260px] sm:w-[450px] sm:h-[450px] rounded-full opacity-[0.05] blur-[80px] sm:blur-[100px] z-0 pointer-events-none"
                 style={{
                   background: "linear-gradient(135deg, #FDA700, #CE5700)",
                   transform: "translate3d(0, 0, 0)"
@@ -139,20 +139,20 @@ export function DigitalBankingSection() {
               />
 
               {/* iPhone 13 Pro pre-rendered mockup from Figma */}
-              <div className="relative w-[269px] h-[543px] z-10 drop-shadow-[0_25px_50px_rgba(0,13,18,0.15)] select-none">
+              <div className="relative w-[230px] h-[464px] min-[360px]:w-[269px] min-[360px]:h-[543px] z-10 drop-shadow-[0_25px_50px_rgba(0,13,18,0.15)] select-none transition-all duration-300">
                 <Image
                   src="/digital_banking/iPhone-13-Pro-Front.png"
                   alt="Digital Banking App Transactions Mockup"
                   width={269}
                   height={543}
-                  className="object-contain"
+                  className="w-full h-full object-contain"
                   priority
                 />
               </div>
             </div>
 
             {/* Right inside: checklist */}
-            <div className="flex flex-col items-start text-left space-y-6 max-w-[269px] relative z-10">
+            <div className="flex flex-col items-start text-left space-y-6 w-full lg:max-w-[269px] relative z-10">
               <h3 className="font-heading text-[16px] font-medium leading-[130%] text-[#000D12]">
                 Fully compliant with regulatory requirement
               </h3>
@@ -188,7 +188,7 @@ export function DigitalBankingSection() {
 
           <div className="w-full lg:max-w-[614px] grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-[76px] items-center relative z-10">
             
-            <div className="flex flex-col items-start text-left space-y-6 max-w-[269px] relative z-10">
+            <div className="flex flex-col items-start text-left space-y-6 w-full lg:max-w-[269px] relative z-10">
               <h3 className="font-heading text-[16px] font-medium leading-[130%] text-[#000D12]">
                 No legacy IT systems
               </h3>
@@ -211,11 +211,11 @@ export function DigitalBankingSection() {
             </div>
 
             {/* Right Block (Column span 1): High-Fidelity iPhone mockup 2 (Telemetry Chart) */}
-            <div className="flex justify-center items-center relative py-6 z-10 max-w-[269px] w-full">
+            <div className="flex justify-center items-center relative py-6 z-10 w-full max-w-[269px] mx-auto">
               
               {/* Subtle blue background glow */}
               <div 
-                className="absolute w-[450px] h-[450px] rounded-full opacity-[0.05] blur-[100px] z-0 pointer-events-none"
+                className="absolute w-[260px] h-[260px] sm:w-[450px] sm:h-[450px] rounded-full opacity-[0.05] blur-[80px] sm:blur-[100px] z-0 pointer-events-none"
                 style={{
                   background: "linear-gradient(135deg, #00B4FD, #003ACE)",
                   transform: "translate3d(0, 0, 0)"
@@ -223,13 +223,13 @@ export function DigitalBankingSection() {
               />
 
               {/* iPhone 13 Pro pre-rendered mockup from Figma */}
-              <div className="relative w-[269px] h-[543px] z-10 drop-shadow-[0_25px_50px_rgba(0,13,18,0.15)] select-none">
+              <div className="relative w-[230px] h-[464px] min-[360px]:w-[269px] min-[360px]:h-[543px] z-10 drop-shadow-[0_25px_50px_rgba(0,13,18,0.15)] select-none transition-all duration-300">
                 <Image
                   src="/digital_banking/iPhone 13 Pro.png"
                   alt="Digital Banking Telemetry Chart Mockup"
                   width={269}
                   height={543}
-                  className="object-contain"
+                  className="w-full h-full object-contain"
                 />
               </div>
 
@@ -257,11 +257,11 @@ export function DigitalBankingSection() {
           <div className="w-full lg:max-w-[614px] grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-[76px] items-center relative z-10">
             
             {/* Left Block (Column span 1): iPhone mockup 3 (Settings Menu) */}
-            <div className="flex justify-center items-center relative py-6 z-10 max-w-[269px] w-full">
+            <div className="flex justify-center items-center relative py-6 z-10 w-full max-w-[269px] mx-auto">
               
               {/* Subtle blue background glow */}
               <div 
-                className="absolute w-[450px] h-[450px] rounded-full opacity-[0.05] blur-[100px] z-0 pointer-events-none"
+                className="absolute w-[260px] h-[260px] sm:w-[450px] sm:h-[450px] rounded-full opacity-[0.05] blur-[80px] sm:blur-[100px] z-0 pointer-events-none"
                 style={{
                   background: "linear-gradient(135deg, #00B4FD, #003ACE)",
                   transform: "translate3d(0, 0, 0)"
@@ -269,18 +269,18 @@ export function DigitalBankingSection() {
               />
 
               {/* iPhone 13 Pro pre-rendered mockup from Figma */}
-              <div className="relative w-[269px] h-[543px] z-10 drop-shadow-[0_25px_50px_rgba(0,13,18,0.15)] select-none">
+              <div className="relative w-[230px] h-[464px] min-[360px]:w-[269px] min-[360px]:h-[543px] z-10 drop-shadow-[0_25px_50px_rgba(0,13,18,0.15)] select-none transition-all duration-300">
                 <Image
                   src="/digital_banking/iPhone-13-Pro-Front (1).png"
                   alt="Digital Banking Settings Profile Mockup"
                   width={269}
                   height={543}
-                  className="object-contain"
+                  className="w-full h-full object-contain"
                 />
               </div>
             </div>
 
-            <div className="flex flex-col items-start text-left space-y-6 max-w-[269px] relative z-10">
+            <div className="flex flex-col items-start text-left space-y-6 w-full lg:max-w-[269px] relative z-10">
               <h3 className="font-heading text-[16px] font-medium leading-[130%] text-[#000D12]">
                 No traditional branches
               </h3>

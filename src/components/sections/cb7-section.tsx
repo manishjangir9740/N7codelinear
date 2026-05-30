@@ -65,11 +65,11 @@ export function CB7Section() {
         {/* Right Column (Laptop Mockup) - Fixed position & overflow cut-off on desktop */}
         {/* On desktop, it is positioned absolutely at right-[-127.33px] and top-[78.35px] to align perfectly with vertically centered text */}
         <div className="w-full lg:w-auto flex justify-center flex-shrink-0 relative z-10 pb-[100px] lg:pb-0 lg:absolute lg:right-[-127.33px] lg:top-[78.35px] lg:pointer-events-none lg:select-none">
-          <div className="relative w-[310px] h-[210px] min-[420px]:w-[360px] min-[420px]:h-[240px] sm:w-[500px] sm:h-[340px] md:w-[651.67px] md:h-[462.29px] transition-all duration-300">
+          <div className="relative w-[270px] h-[180px] min-[360px]:w-[310px] min-[360px]:h-[210px] min-[420px]:w-[360px] min-[420px]:h-[240px] sm:w-[500px] sm:h-[340px] md:w-[651.67px] md:h-[462.29px] transition-all duration-300">
             
             {/* Laptop Screen - Rounded top and gradient border */}
             <div
-              className="absolute top-0 left-1/2 -translate-x-1/2 w-[265px] h-[175px] min-[420px]:w-[308px] min-[420px]:h-[204px] sm:w-[428px] sm:h-[284px] md:w-[651.67px] md:h-[431.99px] border-[1.05px] border-transparent rounded-t-[7px] sm:rounded-t-[11px] md:rounded-t-[15.77px] overflow-hidden"
+              className="absolute top-0 left-1/2 -translate-x-1/2 w-[230px] h-[150px] min-[360px]:w-[265px] min-[360px]:h-[175px] min-[420px]:w-[308px] min-[420px]:h-[204px] sm:w-[428px] sm:h-[284px] md:w-[651.67px] md:h-[431.99px] border-[1.05px] border-transparent rounded-t-[7px] sm:rounded-t-[11px] md:rounded-t-[15.77px] overflow-hidden"
               style={{
                 background: "linear-gradient(#000D12, #000D12) padding-box, linear-gradient(135deg, #00B4FD, #003ACE) border-box",
               }}
@@ -89,7 +89,7 @@ export function CB7Section() {
 
             {/* Laptop Base - Centered, wider than screen, gradient border */}
             <div
-              className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[310px] h-[12px] min-[420px]:w-[360px] min-[420px]:h-[14px] sm:w-[500px] sm:h-[20px] md:w-[765.94px] md:h-[30.3px] border-[1.05px] border-transparent rounded-t-[2px] sm:rounded-t-[4px] md:rounded-t-[5.26px] rounded-b-[6px] sm:rounded-b-[10px] md:rounded-b-[14.72px]"
+              className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[270px] h-[10px] min-[360px]:w-[310px] min-[360px]:h-[12px] min-[420px]:w-[360px] min-[420px]:h-[14px] sm:w-[500px] sm:h-[20px] md:w-[765.94px] md:h-[30.3px] border-[1.05px] border-transparent rounded-t-[2px] sm:rounded-t-[4px] md:rounded-t-[5.26px] rounded-b-[6px] sm:rounded-b-[10px] md:rounded-b-[14.72px]"
               style={{
                 background: "linear-gradient(#000D12, #000D12) padding-box, linear-gradient(135deg, #00B4FD, #003ACE) border-box",
               }}

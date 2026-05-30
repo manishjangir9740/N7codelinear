@@ -100,7 +100,7 @@ export function Solutions() {
 
                   {/* Header containing Title & Optional NBFC Badge */}
                   <div className="flex justify-between items-baseline w-full mb-4">
-                    <h3 className="font-heading text-[22px] font-normal leading-[120%] text-[#E9F4F9] max-w-[263.72px]">
+                    <h3 className="font-heading text-[22px] font-normal leading-[120%] text-[#E9F4F9] max-w-none sm:max-w-[263.72px]">
                       {sol.title}
                     </h3>
                     {sol.badge && (
@@ -111,7 +111,7 @@ export function Solutions() {
                   </div>
 
                   {/* Description Paragraph */}
-                  <p className="font-heading text-[16px] font-normal leading-[130%] text-[#E9F4F9]/60 max-w-[268.51px] mb-6">
+                  <p className="font-heading text-[16px] font-normal leading-[130%] text-[#E9F4F9]/60 max-w-none sm:max-w-[268.51px] mb-6">
                     {sol.description}
                   </p>
 

@@ -48,7 +48,7 @@ export function Footer() {
             
             {/* Frame 128: 3 columns, exact width 816.32px, gap 34px */}
             <div 
-              className="w-full flex flex-col gap-[121px]" 
+              className="w-full flex flex-col gap-[60px] md:gap-[121px]" 
               style={{ maxWidth: "816.32px" }}
             >
               {/* Row 1: Addresses */}

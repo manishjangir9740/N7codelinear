@@ -11,10 +11,10 @@ export const BrandButton = React.forwardRef<HTMLButtonElement & HTMLAnchorElemen
   ({ className, variant = "primary", href, children, ...props }, ref) => {
     // Base classes matching Figma button properties
     const baseClass = cn(
-      "group inline-flex items-center justify-center h-[49px] rounded-[10px] font-mono text-[15px] font-medium uppercase tracking-wider transition-colors duration-300 select-none relative overflow-hidden focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring cursor-pointer active:translate-y-px whitespace-nowrap",
+      "group inline-flex items-center justify-center h-[49px] rounded-[10px] font-mono text-[13px] sm:text-[15px] font-medium uppercase tracking-wider transition-colors duration-300 select-none relative overflow-hidden focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring cursor-pointer active:translate-y-px whitespace-nowrap",
       variant === "primary"
-        ? "text-[#E9F4F9] hover:text-[#003ACE] px-[51px] shadow-lg"
-        : "text-[#E9F4F9] hover:text-[#003ACE] border border-[#E9F4F9] hover:border-[#E9F4F9] px-[59px]",
+        ? "text-[#E9F4F9] hover:text-[#003ACE] px-4 sm:px-[51px] shadow-lg"
+        : "text-[#E9F4F9] hover:text-[#003ACE] border border-[#E9F4F9] hover:border-[#E9F4F9] px-4 sm:px-[59px]",
       className
     );
 

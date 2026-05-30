@@ -13,17 +13,7 @@ function ReadMoreButton({ href = "#contact" }: { href?: string }) {
   return (
     <a
       href={href}
-      className="inline-flex items-center justify-center font-mono text-[12px] font-normal uppercase leading-[130%] tracking-[0%] text-[#E9F4F980] transition-all duration-300 hover:bg-[#E9F4F9]/5"
-      style={{
-        height: "36px",
-        borderRadius: "10px",
-        border: "1px solid rgba(233, 244, 249, 0.5)",
-        paddingTop: "10px",
-        paddingBottom: "10px",
-        paddingLeft: "111px",
-        paddingRight: "111px",
-        whiteSpace: "nowrap",
-      }}
+      className="w-full md:w-auto inline-flex items-center justify-center font-mono text-[12px] font-normal uppercase leading-[130%] tracking-[0%] text-[#E9F4F980] transition-all duration-300 hover:bg-[#E9F4F9]/5 border border-[#E9F4F9]/50 h-[36px] rounded-[10px] py-[10px] px-8 md:px-[111px] whitespace-nowrap"
     >
       READ MORE
     </a>
@@ -93,15 +83,13 @@ export function UpToSpeedSection() {
           {/* Figma: row layout, image left, content right, gap between them */}
           <div className="w-full rounded-[18px] bg-[#01141B] p-6 lg:p-[24px] flex flex-col md:flex-row items-start gap-6 lg:gap-[32px] border border-[#E9F4F9]/5 shadow-2xl">
 
-            {/* Left Graphic: #07193C bg, 295px w, 267px h, rounded-8px */}
+            {/* Left Graphic: #07193C bg, responsive w/h, rounded-8px */}
             <div
-              className="relative flex-shrink-0 bg-[#07193C] rounded-[8px] flex items-center justify-center overflow-hidden"
-              style={{ width: "295px", height: "267px", minWidth: "295px" }}
+              className="relative flex-shrink-0 bg-[#07193C] rounded-[8px] flex items-center justify-center overflow-hidden w-full md:w-[295px] h-[200px] md:h-[267px]"
             >
-              {/* Inner image: 257.2px x 218.18px, centered (24.41px top/bottom offset, 18.9px left/right) */}
+              {/* Inner image: responsive sizing */}
               <div
-                className="relative"
-                style={{ width: "257.2px", height: "218.18px" }}
+                className="relative w-[200px] h-[170px] md:w-[257.2px] md:h-[218.18px]"
               >
                 <Image
                   src="/up-to-speed/Frame 55.png"

@@ -63,32 +63,32 @@ export function Header() {
               <Terminal className="size-5 text-[#0066FF]" />
               <span className="font-mono text-base font-bold">N7 Enterprise</span>
             </SheetTitle>
-            <nav className="flex flex-col space-y-4">
+            <nav className="flex flex-col space-y-4 px-5">
               <button
                 onClick={() => setIsOpen(false)}
-                className="flex items-center justify-between text-left font-mono text-sm font-semibold uppercase text-[#E9F4F9] hover:text-white py-2 border-b border-white/5 cursor-pointer"
+                className="flex items-center justify-between text-left font-mono text-[12px] font-medium uppercase text-[#E9F4F9] hover:text-white py-3 border-b border-white/5 cursor-pointer"
               >
                 <span>Solutions</span>
-                <ChevronDown className="size-4 text-[#E9F4F9]/70" />
+                <ChevronDown className="size-3 text-[#E9F4F9]/70" />
               </button>
               <button
                 onClick={() => setIsOpen(false)}
-                className="flex items-center justify-between text-left font-mono text-sm font-semibold uppercase text-[#E9F4F9] hover:text-white py-2 border-b border-white/5 cursor-pointer"
+                className="flex items-center justify-between text-left font-mono text-[12px] font-medium uppercase text-[#E9F4F9] hover:text-white py-3 border-b border-white/5 cursor-pointer"
               >
                 <span>Resources</span>
-                <ChevronDown className="size-4 text-[#E9F4F9]/70" />
+                <ChevronDown className="size-3 text-[#E9F4F9]/70" />
               </button>
               <Link
                 href="#architecture"
                 onClick={() => setIsOpen(false)}
-                className="font-mono text-sm font-semibold uppercase text-[#E9F4F9] hover:text-white py-2 border-b border-white/5"
+                className="font-mono text-[12px] font-medium uppercase text-[#E9F4F9] hover:text-white py-3 border-b border-white/5"
               >
                 About Us
               </Link>
               <Link
                 href="#contact"
                 onClick={() => setIsOpen(false)}
-                className="flex h-10 w-full items-center justify-center font-mono text-xs font-semibold uppercase text-[#E9F4F9] border border-white/30 rounded-lg hover:bg-white/10 transition-colors mt-4"
+                className="flex h-[36px] w-full items-center justify-center font-mono text-[10px] font-medium uppercase text-[#E9F4F9] border border-white/30 rounded-lg hover:bg-white/10 transition-colors mt-6"
               >
                 Request Demo
               </Link>

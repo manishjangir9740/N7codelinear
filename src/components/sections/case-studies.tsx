@@ -142,14 +142,16 @@ function DotIndicator({
 export function CaseStudiesSection() {
   const [current, setCurrent] = useState(0);
   const total = SLIDES.length;
-  const [windowWidth, setWindowWidth] = useState(1440);
+  const [mounted, setMounted] = useState(false);
+  const [windowWidth, setWindowWidth] = useState(375);
 
   // Track window size to compute responsive positioning
   useEffect(() => {
+    setMounted(true);
+    setWindowWidth(window.innerWidth);
     const handleResize = () => {
       setWindowWidth(window.innerWidth);
     };
-    handleResize();
     window.addEventListener("resize", handleResize);
     return () => window.removeEventListener("resize", handleResize);
   }, []);
@@ -189,10 +191,9 @@ export function CaseStudiesSection() {
     dragStart.current = null;
   };
 
-  // Dimensions of cards and shifting based on screen size:
-  const isDesktop = windowWidth >= 1200;
-  const isTablet = windowWidth >= 768 && windowWidth < 1200;
-  const isMobile = windowWidth < 768;
+  const isDesktop = mounted && windowWidth >= 1200;
+  const isTablet = mounted && windowWidth >= 768 && windowWidth < 1200;
+  const isMobile = !mounted || windowWidth < 768;
 
   // Exact Figma properties:
   let cardWidth = 1015;
@@ -228,7 +229,7 @@ export function CaseStudiesSection() {
     shift = windowWidth * 0.1;
   } else if (isMobile) {
     cardWidth = windowWidth - 32;
-    cardHeight = 520;
+    cardHeight = 400;
     shift = 0; // Stack flatly on mobile viewports
   }
 
@@ -324,12 +325,12 @@ export function CaseStudiesSection() {
                 >
                   {isMobile ? (
                     // Responsive Mobile Layout
-                    <div className="w-full h-full flex flex-col items-stretch p-4 gap-4">
+                    <div className="w-full h-full flex flex-col items-stretch p-4 gap-3">
                       {/* Left: image block */}
                       <div
-                        className="w-full h-[180px] bg-[#07193C] rounded-[11px] flex items-center justify-center relative overflow-hidden"
+                        className="w-full h-[140px] bg-[#07193C] rounded-[11px] flex items-center justify-center relative overflow-hidden"
                       >
-                        <div className="relative w-[180px] h-[152px]">
+                        <div className="relative w-[140px] h-[118px]">
                           <Image
                             src={slide.imageSrc}
                             alt="Case study illustration"
@@ -498,7 +499,18 @@ export function CaseStudiesSection() {
         {/* VIEW ALL Link (aligned with the right side of the active card) */}
         <a
           href="#contact"
-          className="absolute right-4 lg:right-0 inline-flex items-center gap-[8px] font-mono text-[13px] font-normal uppercase text-[#00B4FD] hover:text-[#00CFFD] transition-colors duration-200 group"
+          className="hidden sm:inline-flex absolute right-4 lg:right-0 items-center gap-[8px] font-mono text-[13px] font-normal uppercase text-[#00B4FD] hover:text-[#00CFFD] transition-colors duration-200 group"
+        >
+          <span className="underline decoration-1 underline-offset-[3px]">VIEW ALL</span>
+          <span className="transition-transform duration-200 group-hover:translate-x-1 text-[15px]">→</span>
+        </a>
+      </div>
+
+      {/* Mobile-only View All Link */}
+      <div className="sm:hidden w-full flex justify-center mt-6 px-4">
+        <a
+          href="#contact"
+          className="inline-flex items-center gap-[8px] font-mono text-[13px] font-normal uppercase text-[#00B4FD] hover:text-[#00CFFD] transition-colors duration-200 group"
         >
           <span className="underline decoration-1 underline-offset-[3px]">VIEW ALL</span>
           <span className="transition-transform duration-200 group-hover:translate-x-1 text-[15px]">→</span>
